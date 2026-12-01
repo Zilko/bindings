@@ -19523,7 +19523,7 @@ class PlayLayer : GJBaseGameLayer, CCCircleWaveDelegate, CurrencyRewardDelegate,
     void showEndLayer() = win 0x50b000, imac 0x82b00, m1 0x7928c, ios 0x143dd8;
     void showHint() = win 0x5136e0, imac 0x883e0, m1 0x7e470;
     void showNewBest(bool newReward, int orbs, int diamonds, bool demonKey, bool noRetry, bool noTitle) = win 0x507e20, imac 0x82b90, m1 0x79314, ios 0x143e54;
-    void showRetryLayer() = win 0x50b210;
+    void showRetryLayer() = win 0x50b210, imac 0x84250, m1 0x7a7d4, ios 0x144f5c;
     void showTwoPlayerGuide() = win 0x50b3c0, imac 0x7ec00, m1 0x759c4;
     void spawnCircle() = win 0x50a7b0, imac 0x819e0, m1 0x78300, ios 0x1432b4;
     void spawnFirework() = win 0x50a8a0, imac 0x828b0, m1 0x79084, ios 0x143bd0;
